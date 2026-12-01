@@ -1,25 +1,34 @@
 <script setup>
 import { ref } from 'vue'
 
-const isActive = ref(true)
+// 1. Shuru mein bulb band (false) hai
+const isOn = ref(false)
 </script>
 
 <template>
-  <h1 :class="isActive ? 'green' : 'red'">
-    Hello World
-  </h1>
+  <!-- 2. Agar isOn true hoga, to 'roshni' class khud lag jayegi -->
+  <div class="bulb" :class="{ light: isOn }">
+    Bulb
+  </div>
 
-  <button @click="isActive = !isActive">
-    Change Color
+  <!-- 3. Button dabane par false ko true aur true ko false karein -->
+  <button @click="isOn = !isOn">
+    Switch On / Off
   </button>
 </template>
 
 <style>
-.green {
-  color: green;
+/* Normal halat (jab bulb band hai) */
+.bulb {
+  width: 100px;
+  padding: 20px;
+  background-color: grey;
+  color: white;
 }
 
-.red {
-  color: red;
+/* Yeh class sirf tab lagegi jab isOn = true hoga */
+.light {
+  background-color: yellow;
+  color: black;
 }
 </style>

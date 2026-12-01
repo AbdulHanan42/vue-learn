@@ -1,13 +1,20 @@
-<script setup></script>
-<template>
-    <div>
-    <h1>Hello this is my  component!</h1>
-    </div>
-</template>
-<style scoped>
-h1 {
-    color: #fff;
-    background: black;
-    text-align: center;
+<script setup>
+import { reactive } from 'vue'
+
+const userForm = reactive({
+  name: 'Ali',
+  email: 'ali@example.com',
+  skills: ['HTML', 'CSS']
+})
+
+function addSkill() {
+  // Direct access — .value ki zaroorat nahi
+  userForm.skills.push('Vue 3')
 }
-</style>
+</script>
+
+<template>
+  <input v-model="userForm.name" />
+  <p>{{ userForm.name }} — Skills: {{ userForm.skills.join(', ') }}</p>
+  <button @click="addSkill">Add Vue 3</button>
+</template>

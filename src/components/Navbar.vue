@@ -1,25 +1,23 @@
-<script setup>
-import { ref } from 'vue'
-const role = ref ('admin')
-const count = ref(0)
-
-function increment() {
-    count.value++
-}
-function decrement() {
-  count.value--
-}
-setTimeout(() => {
-  role.value = 'HR'
-}, 5000)
-</script>
-
+<script setup></script>
 <template>
- <button @click="increment">Increment Value!</button>
- <!--<p>{{ count }}</p> -->
- <button @click="decrement">Decrement Value!</button>
- <p>{{ count }}</p>
- <br>
- <br>
- <h1>{{ role }}</h1>
+    <nav>
+    <a href="/">Home</a>
+    <a href="/about">About</a>
+    <a href="/contact">Contact</a>
+    </nav>
 </template>
+<style scoped>
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 6px;
+    background-color: #333;
+   
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+}
+</style>
