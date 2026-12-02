@@ -1,19 +1,19 @@
 <script setup>
-import {ref} from 'vue'
-const num = ref(0);
-const isShow = ref(false)
-function increment() {
-    num.value++
-}
-function toggleShow() {
-    isShow.value = !isShow.value
-}
+import { ref } from 'vue';
+
+// Student v-model se number likhega
+const marks = ref(85);
 </script>
+
 <template>
-   <button @click="increment">Increament</button>
-   <h1>{{ num }}</h1>
-   <button @click="toggleShow">Toggle Show</button>
-   <p>{{ isShow }}</p>
-   
+  <div>
+    <label>Apne Marks Likhein: </label>
+    <input type="number" v-model="marks" />
+
+    <!-- Conditions check ho rahi hain -->
+    <p v-if="marks >= 80" style="color: green;">Grade A+ (Zabardast!)</p>
+    <p v-else-if="marks >= 60" style="color: blue;">Grade B (Achha hai)</p>
+    <p v-else-if="marks >= 40" style="color: orange;">Grade C (Pass)</p>
+    <p v-else style="color: red;">Fail (Dubara koshish karein)</p>
+  </div>
 </template>
-<style></style>

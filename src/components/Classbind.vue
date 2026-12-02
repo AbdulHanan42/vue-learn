@@ -7,7 +7,7 @@ const isOn = ref(false)
 
 <template>
   <!-- 2. Agar isOn true hoga, to 'roshni' class khud lag jayegi -->
-  <div class="bulb" :class="{ light: isOn }">
+  <div class="bulb" v-bind:class="{ light: isOn }">
     Bulb
   </div>
 
@@ -30,5 +30,9 @@ const isOn = ref(false)
 .light {
   background-color: yellow;
   color: black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 900px;
 }
 </style>
