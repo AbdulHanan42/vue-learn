@@ -42,7 +42,7 @@ const userTier = ref('standard');
       v-else-if="distanceKm <= 5"
       class="msg bike"
     >
-      Bike Ride best hai — kam kiraya aur jaldi pahunchegi.
+      Bike Ride best hai  kam kiraya aur jaldi pahunchegi.
     </p>
 
     <p
