@@ -79,7 +79,7 @@ input, select {
   padding: 10px;
   border-radius: 6px;
   font-weight: bold;
-}
+}   
 
 .warn { background: #fef3c7; color: #92400e; }
 .vip  { background: #ede9fe; color: #5b21b6; }
