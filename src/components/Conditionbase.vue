@@ -56,14 +56,14 @@ const userTier = ref('standard');
 
 <style scoped>
 .box {
-  max-width: 420px;
+  max-width: auto;
   padding: 16px;
   border: 1px solid #ddd;
   border-radius: 8px;
 }
 
 label {
-  display: block;
+  
   margin-top: 10px;
   font-weight: bold;
 }
