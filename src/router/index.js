@@ -10,8 +10,8 @@ const routes = [
     component: ConditionShow
   },
   {
-    path: '/home',
-    name: 'Homeview',
+    path: '/homepage',
+    name: 'Homepage',
     component: Homeview
   },
   {
