@@ -1,5 +1,4 @@
 import { createRouter, createWebHistory } from 'vue-router'
-import Homeview from '@/views/HomePage.vue'
 import Aboutview from '@/views/AboutPage.vue'
 import ConditionShow from '@/components/Conditionshow.vue'
 const routes = [
@@ -9,11 +8,7 @@ const routes = [
     name: 'HeroSec',
     component: ConditionShow
   },
-  {
-    path: '/home',
-    name: 'Homeview',
-    component: Homeview
-  },
+ 
   {
     path:'/about',
     name: 'Aboutview',
